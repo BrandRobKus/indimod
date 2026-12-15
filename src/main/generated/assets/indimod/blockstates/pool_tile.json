@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "indimod:block/pool_tile"
+    }
+  }
+}
