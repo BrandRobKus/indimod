@@ -1,7 +1,6 @@
 package com.indigo.indimod.items;
 
 import com.indigo.indimod.IndiMod;
-import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
