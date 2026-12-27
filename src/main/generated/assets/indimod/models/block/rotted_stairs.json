@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "indimod:block/rotted_planks",
+    "side": "indimod:block/rotted_planks",
+    "top": "indimod:block/rotted_planks"
+  }
+}

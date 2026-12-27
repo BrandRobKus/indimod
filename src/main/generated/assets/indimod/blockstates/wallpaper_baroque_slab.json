@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "indimod:block/wallpaper_baroque_slab"
+    },
+    "type=double": {
+      "model": "indimod:block/wallpaper_baroque"
+    },
+    "type=top": {
+      "model": "indimod:block/wallpaper_baroque_slab_top"
+    }
+  }
+}

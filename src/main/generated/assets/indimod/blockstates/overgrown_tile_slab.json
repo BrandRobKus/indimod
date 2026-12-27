@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "indimod:block/overgrown_tile_slab"
+    },
+    "type=double": {
+      "model": "indimod:block/overgrown_tile"
+    },
+    "type=top": {
+      "model": "indimod:block/overgrown_tile_slab_top"
+    }
+  }
+}

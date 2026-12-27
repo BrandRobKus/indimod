@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "indimod:block/wallpaper_striped_slab"
+    },
+    "type=double": {
+      "model": "indimod:block/wallpaper_striped"
+    },
+    "type=top": {
+      "model": "indimod:block/wallpaper_striped_slab_top"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "indimod:block/wallpaper_rotting_slab"
+    },
+    "type=double": {
+      "model": "indimod:block/wallpaper_rotting"
+    },
+    "type=top": {
+      "model": "indimod:block/wallpaper_rotting_slab_top"
+    }
+  }
+}

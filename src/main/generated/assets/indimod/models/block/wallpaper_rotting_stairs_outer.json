@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "indimod:block/wallpaper_rotting",
+    "side": "indimod:block/wallpaper_rotting",
+    "top": "indimod:block/wallpaper_rotting"
+  }
+}

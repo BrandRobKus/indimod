@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "indimod:block/pool_tile_slab"
+    },
+    "type=double": {
+      "model": "indimod:block/pool_tile"
+    },
+    "type=top": {
+      "model": "indimod:block/pool_tile_slab_top"
+    }
+  }
+}

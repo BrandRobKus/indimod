@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "indimod:block/pool_tile",
+    "side": "indimod:block/pool_tile",
+    "top": "indimod:block/pool_tile"
+  }
+}

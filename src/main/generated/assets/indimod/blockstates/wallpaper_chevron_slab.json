@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "indimod:block/wallpaper_chevron_slab"
+    },
+    "type=double": {
+      "model": "indimod:block/wallpaper_chevron"
+    },
+    "type=top": {
+      "model": "indimod:block/wallpaper_chevron_slab_top"
+    }
+  }
+}

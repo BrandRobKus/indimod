@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "indimod:block/overgrown_tile",
+    "side": "indimod:block/overgrown_tile",
+    "top": "indimod:block/overgrown_tile"
+  }
+}

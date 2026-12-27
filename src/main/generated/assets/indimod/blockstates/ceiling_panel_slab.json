@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "indimod:block/ceiling_panel_slab"
+    },
+    "type=double": {
+      "model": "indimod:block/ceiling_panel"
+    },
+    "type=top": {
+      "model": "indimod:block/ceiling_panel_slab_top"
+    }
+  }
+}
