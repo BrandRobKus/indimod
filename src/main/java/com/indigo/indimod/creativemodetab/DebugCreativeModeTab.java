@@ -18,13 +18,38 @@ public class DebugCreativeModeTab {
                     .displayItems((parameters, output) -> {
                         output.accept(IndiModBlocks.ALGAE);
                         output.accept(IndiModBlocks.CEILING_PANEL);
+                        output.accept(IndiModBlocks.CEILING_PANEL_SLAB);
+                        output.accept(IndiModBlocks.CEILING_PANEL_STAIRS);
+                        output.accept(IndiModBlocks.CEILING_PANEL_WALL);
                         output.accept(IndiModBlocks.POOL_TILE);
+                        output.accept(IndiModBlocks.CEILING_PANEL_SLAB);
+                        output.accept(IndiModBlocks.CEILING_PANEL_STAIRS);
+                        output.accept(IndiModBlocks.CEILING_PANEL_WALL);
                         output.accept(IndiModBlocks.ROTTED_PLANKS);
+                        output.accept(IndiModBlocks.ROTTED_SLAB);
+                        output.accept(IndiModBlocks.ROTTED_STAIRS);
+                        output.accept(IndiModBlocks.ROTTED_WALL);
+                        output.accept(IndiModBlocks.ROTTED_FENCE);
                         output.accept(IndiModBlocks.BAROQUE_WALLPAPER);
+                        output.accept(IndiModBlocks.BAROQUE_WALLPAPER_SLAB);
+                        output.accept(IndiModBlocks.BAROQUE_WALLPAPER_STAIRS);
+                        output.accept(IndiModBlocks.BAROQUE_WALLPAPER_WALL);
                         output.accept(IndiModBlocks.CHEVRON_WALLPAPER);
+                        output.accept(IndiModBlocks.CHEVRON_WALLPAPER_SLAB);
+                        output.accept(IndiModBlocks.CHEVRON_WALLPAPER_STAIRS);
+                        output.accept(IndiModBlocks.CHEVRON_WALLPAPER_WALL);
                         output.accept(IndiModBlocks.OLD_WALLPAPER);
+                        output.accept(IndiModBlocks.OLD_WALLPAPER_SLAB);
+                        output.accept(IndiModBlocks.OLD_WALLPAPER_STAIRS);
+                        output.accept(IndiModBlocks.OLD_WALLPAPER_WALL);
                         output.accept(IndiModBlocks.ROTTING_WALLPAPER);
+                        output.accept(IndiModBlocks.ROTTING_WALLPAPER_SLAB);
+                        output.accept(IndiModBlocks.ROTTING_WALLPAPER_STAIRS);
+                        output.accept(IndiModBlocks.ROTTING_WALLPAPER_WALL);
                         output.accept(IndiModBlocks.STRIPED_WALLPAPER);
+                        output.accept(IndiModBlocks.STRIPED_WALLPAPER_SLAB);
+                        output.accept(IndiModBlocks.STRIPED_WALLPAPER_STAIRS);
+                        output.accept(IndiModBlocks.STRIPED_WALLPAPER_WALL);
                     }).build());
 
     public static void registerModCreativeModeTabs() {
